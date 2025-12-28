@@ -1,0 +1,41 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header h1 {
+  font-size: 20px;
+  color: #1e293b;
+}
+
+.header p {
+  font-size: 14px;
+  color: #475569;
+  margin-left: auto;
+  margin-right: 16px;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+
+.cart span {
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .header h1 {
+    font-size: 24px;
+  }
+}
